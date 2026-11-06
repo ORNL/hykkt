@@ -2,6 +2,10 @@
 
 # HyKKT
 
+## Note
+
+**This project is archived. The development of HyKKT is continued within [Re::Solve](https://github.com/ORNL/ReSolve) project. All issues and suggestions should be directed there.**
+
 ## Description
 HyKKT (pronounced as _hiked_) is a package for solving systems of equations and unknowns resulting from an iterative solution of an optimization
 problem, for example optimal power flow, which uses hardware accelerators (GPUs) efficiently.
